@@ -1,0 +1,84 @@
+# Global properties
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#000000"
+terminal-font: "Fixedsys Excelsior 3.01 Regular 26"
+
+terminal-box: "terminal_box_*.png"
+terminal-left: "25%"
+terminal-top: "25%"
+terminal-width: "50%"
+terminal-height: "50%"
+terminal-border: "0"
+
+# Line 1
++ label {
+  left = 25%
+  top = 25%
+  width = 50%
+  align = "center"
+  text = "GNU GRAND UNIFIED BOOTLOADER VER 2.2"
+  color = "#FF9A3F"
+  font = "Fixedsys Excelsior 3.01 Regular 26"
+}
+
+# Line 2
++ label {
+  left = 25%
+  top = 25%+30 
+  width = 50%
+  align = "center"
+  text = "-- WELCOME VISITOR --"
+  color = "#FF9A3F"
+  font = "Fixedsys Excelsior 3.01 Regular 30"
+}
+
+# Line 3
++ label {
+  left = 25%
+  top = 25%+60
+  width = 50%
+  align = "center"
+  text = "PLEASE SELECT OPERATING SYSTEM TO BOOT:"
+  color = "#FF9A3F"
+  font = "Fixedsys Excelsior 3.01 Regular 26"
+}
+
+# Boot menu
++ boot_menu {
+  left = 28%
+  top = 37%
+  width = 44%
+  height = 28%
+  item_font = "Fixedsys Excelsior 3.01 Regular 28"
+  item_color = "#FF9A3F"
+  selected_item_color = "#ffffff"
+  item_height = 44
+  item_spacing = 8
+  item_icon_space = 12
+  item_pixmap_style = "item_*.png"
+  selected_item_pixmap_style = "selected_item_*.png"
+}
+
+# Countdown message
++ label {
+  left = 25%
+  top = 68%
+  width = 50%
+  align = "center"
+  id = "__timeout__"
+  text = "STANDBY FOR AUTOMATIC BOOT IN %d"
+  color = "#D28035"
+  font = "Fixedsys Excelsior 3.01 Regular 26"
+}
+
+# Navigation keys hint 
++ label {
+  left = 25%
+  top = 72%
+  width = 50%
+  align = "center"
+  text = "↑/↓ - NAVIGATE     C - COMMAND     ↲ - CONFIRM"
+  color = "#C17632"
+  font = "Fixedsys Excelsior 3.01 Regular 26"
+}
